@@ -1,0 +1,31 @@
+{
+  "name": "catalogo_filmes",
+  "version": "1.0.0",
+  "description": "projeto de um catalogo de filmes que estao no cinema, com um grande lançamento utilizando as linguagens HTML e CSS para estilizaçõs e marcação",
+  "keywords": [
+    "CSS",
+    "HTML",
+    "tables",
+    "estruturação",
+    "estilização",
+    "resolução",
+    "filmes",
+    "catalogo",
+    "cartaz"
+  ],
+  "homepage": "https://github.com/pedro-negri/catalogo_filmes#readme",
+  "bugs": {
+    "url": "https://github.com/pedro-negri/catalogo_filmes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pedro-negri/catalogo_filmes.git"
+  },
+  "license": "ISC",
+  "author": "Pedro Negri",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
