@@ -5,17 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="discription" content="projeto de um catalogo de filmes que estao no cinema, 
     com um grande lançamento utilizando as linguagens HTML e CSS para estilizaçõs e marcação">
-    <title>Document</title>
+    <link rel="stylesheet" href="./src/css/global.css">
+    <title>Catalogo Filmes</title>
 </head>
 <body>
     <!-- Cabeaçalho -->
-    <header>
-
+    <header class="cabecalho">
+        <section class="conteudo__cabecalho">
+            <h1>Catálogo Filmes</h1>
+            <p>Sinopse, Trailers e informações de filmes de 2026</p>
+        </section>
     </header>
 
     <!-- Conteudo Principal -->
     <main>
-
+        <table class="table-catalogo">
+            <thead>
+                <tr>
+                    <th class="table-catalogo__cabeçalho">Cartaz</th>
+                    <th class="table-catalogo__cabeçalho">Titulo/Sinopse</th>
+                    <th class="table-catalogo__cabeçalho">Trailer</th>
+                    <th class="table-catalogo__cabeçalho">Atores</th>
+                    <th class="table-catalogo__cabeçalho">Lançamento</th>
+                    <th class="table-catalogo__cabeçalho">Periodo em Cartaz</th>
+                    <th class="table-catalogo__cabeçalho">Narração</th>
+                </tr>
+            </thead>
+        </table>
     </main>
 
     <!-- Rodapé -->
