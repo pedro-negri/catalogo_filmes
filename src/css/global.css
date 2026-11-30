@@ -1,0 +1,20 @@
+@import url(./reset.css);
+
+.cabecalho{
+    width: 100vw;
+    height: 15vh;
+    background-color: aliceblue;
+}
+
+.conteudo__cabecalho{
+    text-align: center;
+}
+
+.table-catalogo{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    overflow: hidden;
+    padding: 10px;
+    margin: 30px;
+}
