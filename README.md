@@ -51,13 +51,13 @@ Para visualizar e testar este projeto na sua máquina, siga os passos abaixo:
 ### Passo 1: Clonar o repositório
 Abra o terminal e execute o comando:
 ```bash
-git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+git clone https://github.com/pedro-negri/catalogo_filmes.git
 ```
 
 ### Passo 2: Abrir o projeto no VS Code
 Acesse a pasta do projeto e abra-o no Visual Studio Code:
 ```bash
-cd NOME-DO-REPOSITORIO
+cd catalogo_filmes
 code .
 ```
 
@@ -74,5 +74,4 @@ Para garantir que os arquivos de áudio e estilos carreguem corretamente em um a
 
 Fique à vontade para entrar em contato, trocar experiências sobre tecnologia ou avaliar outros projetos do meu portfólio:
 
-* **LinkedIn:** [Seu Nome - LinkedIn](https://www.linkedin.com/in/seu-perfil-aqui)
-* **GitHub:** [Seu Usuário - GitHub](https://github.com/seu-usuario-aqui)
+* **GitHub:** [Seu Usuário - GitHub](https://github.com/pedro-negri/)
