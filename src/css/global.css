@@ -1,13 +1,18 @@
 @import url(./reset.css);
 
+.conteudo-principal{
+   max-width: 110rem;
+}
+
 .cabecalho{
-    width: 100vw;
-    height: 15vh;
+    width: 100%;
+    height: 150px;
     background-color: aliceblue;
 }
 
 .conteudo__cabecalho{
     text-align: center;
+    padding: 50px;
 }
 
 .table-catalogo{
@@ -15,6 +20,14 @@
     border-collapse: collapse;
     text-align: center;
     overflow: hidden;
-    padding: 10px;
-    margin: 30px;
+    margin: 75px;
+}
+
+th,td{
+    border: 2px solid;
+    padding: 15px;
+}
+
+iframe{
+    width: 500px;
 }
